@@ -1,0 +1,14 @@
+C:\Users\godoe\Downloads\Assigment 1 task 3\bin\Debug\net9.0\Assigment 1 task 3.exe
+C:\Users\godoe\Downloads\Assigment 1 task 3\bin\Debug\net9.0\Assigment 1 task 3.deps.json
+C:\Users\godoe\Downloads\Assigment 1 task 3\bin\Debug\net9.0\Assigment 1 task 3.runtimeconfig.json
+C:\Users\godoe\Downloads\Assigment 1 task 3\bin\Debug\net9.0\Assigment 1 task 3.dll
+C:\Users\godoe\Downloads\Assigment 1 task 3\bin\Debug\net9.0\Assigment 1 task 3.pdb
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.AssemblyInfoInputs.cache
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.AssemblyInfo.cs
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.csproj.CoreCompileInputs.cache
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.dll
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\refint\Assigment 1 task 3.dll
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.pdb
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\Assigment 1 task 3.genruntimeconfig.cache
+C:\Users\godoe\Downloads\Assigment 1 task 3\obj\Debug\net9.0\ref\Assigment 1 task 3.dll
